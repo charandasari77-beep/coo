@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SmartAttend — Teacher Attendance</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="https://unpkg.com/html5-qrcode@2.3.8/html5-qrcode.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+</head>
+<body>
+<div class="app-shell">
+  <aside class="sidebar" id="sidebar">
+    <div class="brand"><div class="brand-mark">S</div><div><b>SmartAttend</b><small>CLASSROOM PORTAL</small></div></div>
+    <div class="side-label">WORKSPACE</div>
+    <nav>
+      <button class="nav-item active" data-page="dashboard"><span>▦</span> Dashboard</button>
+      <button class="nav-item" data-page="students"><span>♙</span> Students</button>
+      <button class="nav-item" data-page="cards"><span>▣</span> QR ID Cards</button>
+      <button class="nav-item" data-page="attendance"><span>◉</span> Take Attendance</button>
+      <button class="nav-item" data-page="records"><span>▤</span> Attendance Records</button>
+      <button class="nav-item" data-page="reports"><span>▥</span> Reports</button>
+    </nav>
+    <div class="sidebar-bottom">
+      <div class="teacher-card"><div class="avatar">T</div><div><b>Teacher Account</b><small>Class Administrator</small></div><span class="online-dot"></span></div>
+      <button class="nav-item" id="resetDemo"><span>↻</span> Reset demo data</button>
+    </div>
+  </aside>
+  <main class="main">
+    <header class="topbar">
+      <button class="mobile-menu" id="mobileMenu">☰</button>
+      <div><div class="eyebrow">CLASSROOM MANAGEMENT</div><h1 id="pageTitle">Dashboard</h1></div>
+      <div class="top-actions"><span class="today-pill" id="todayLabel"></span><div class="top-avatar">T</div></div>
+    </header>
+    <section id="pageContent" class="content"></section>
+    <footer>SmartAttend <span>•</span> Teacher-controlled QR attendance <span class="demo-tag">DEMO MODE · DATA SAVED IN THIS BROWSER</span></footer>
+  </main>
+</div>
+<div class="toast-wrap" id="toastWrap"></div>
+<div class="modal-backdrop hidden" id="modalBackdrop"><div class="modal" id="modal"></div></div>
+<script src="app.js"></script>
+</body>
+</html>
